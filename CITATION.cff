@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "cTaG"
+type: software
+abstract: "A pan-cancer machine-learning model that uses ratio-metric features of somatic mutations to label genes as tumour suppressors or oncogenes, including driver genes that are rarely mutated."
+authors:
+  - given-names: "Malvika"
+    family-names: "Sudhakar"
+  - given-names: "Raghunathan"
+    family-names: "Rengaswamy"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/cTaG"
+url: "https://ramanlab.github.io/software/ctag/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Novel ratio-metric features enable the identification of new driver genes across cancer types"
+  authors:
+    - given-names: "Malvika"
+      family-names: "Sudhakar"
+    - given-names: "Raghunathan"
+      family-names: "Rengaswamy"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "Scientific Reports"
+  year: 2022
+  volume: "12"
+  start: "5"
+  doi: "10.1038/s41598-021-04015-y"
+
